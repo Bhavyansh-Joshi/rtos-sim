@@ -1,0 +1,26 @@
+[
+{
+  "directory": "C:/msys64/home/bhavy/rtos-sim/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe  @CMakeFiles/rtos_sim.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\rtos_sim.dir\\src\\main.cpp.obj -c C:\\msys64\\home\\bhavy\\rtos-sim\\src\\main.cpp",
+  "file": "C:/msys64/home/bhavy/rtos-sim/src/main.cpp",
+  "output": "CMakeFiles/rtos_sim.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/msys64/home/bhavy/rtos-sim/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe  @CMakeFiles/rtos_sim.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\rtos_sim.dir\\src\\Task.cpp.obj -c C:\\msys64\\home\\bhavy\\rtos-sim\\src\\Task.cpp",
+  "file": "C:/msys64/home/bhavy/rtos-sim/src/Task.cpp",
+  "output": "CMakeFiles/rtos_sim.dir/src/Task.cpp.obj"
+},
+{
+  "directory": "C:/msys64/home/bhavy/rtos-sim/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe  @CMakeFiles/rtos_sim.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\rtos_sim.dir\\src\\Scheduler.cpp.obj -c C:\\msys64\\home\\bhavy\\rtos-sim\\src\\Scheduler.cpp",
+  "file": "C:/msys64/home/bhavy/rtos-sim/src/Scheduler.cpp",
+  "output": "CMakeFiles/rtos_sim.dir/src/Scheduler.cpp.obj"
+},
+{
+  "directory": "C:/msys64/home/bhavy/rtos-sim/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe  @CMakeFiles/rtos_sim.dir/includes_CXX.rsp -std=gnu++17 -o CMakeFiles\\rtos_sim.dir\\src\\ResourceManager.cpp.obj -c C:\\msys64\\home\\bhavy\\rtos-sim\\src\\ResourceManager.cpp",
+  "file": "C:/msys64/home/bhavy/rtos-sim/src/ResourceManager.cpp",
+  "output": "CMakeFiles/rtos_sim.dir/src/ResourceManager.cpp.obj"
+}
+]

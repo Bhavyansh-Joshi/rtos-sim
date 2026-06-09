@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/msys64/home/bhavy/rtos-sim/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

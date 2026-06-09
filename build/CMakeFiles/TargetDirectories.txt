@@ -1,0 +1,3 @@
+C:/msys64/home/bhavy/rtos-sim/build/CMakeFiles/rtos_sim.dir
+C:/msys64/home/bhavy/rtos-sim/build/CMakeFiles/edit_cache.dir
+C:/msys64/home/bhavy/rtos-sim/build/CMakeFiles/rebuild_cache.dir
