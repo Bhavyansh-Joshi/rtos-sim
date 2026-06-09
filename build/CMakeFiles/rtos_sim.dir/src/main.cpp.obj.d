@@ -152,8 +152,7 @@ CMakeFiles/rtos_sim.dir/src/main.cpp.obj: \
  C:/msys64/mingw64/include/c++/15.2.0/backward/auto_ptr.h \
  C:/msys64/mingw64/include/c++/15.2.0/pstl/glue_memory_defs.h \
  C:/msys64/mingw64/include/c++/15.2.0/pstl/execution_defs.h \
- C:/msys64/mingw64/include/c++/15.2.0/functional \
- C:/msys64/mingw64/include/c++/15.2.0/bits/std_function.h \
+ C:/msys64/home/bhavy/rtos-sim/include/ResourceManager.hpp \
  C:/msys64/mingw64/include/c++/15.2.0/unordered_map \
  C:/msys64/mingw64/include/c++/15.2.0/bits/unordered_map.h \
  C:/msys64/mingw64/include/c++/15.2.0/bits/hashtable.h \
@@ -161,6 +160,4 @@ CMakeFiles/rtos_sim.dir/src/main.cpp.obj: \
  C:/msys64/mingw64/include/c++/15.2.0/bits/enable_special_members.h \
  C:/msys64/mingw64/include/c++/15.2.0/bits/node_handle.h \
  C:/msys64/mingw64/include/c++/15.2.0/bits/erase_if.h \
- C:/msys64/mingw64/include/c++/15.2.0/array \
- C:/msys64/mingw64/include/c++/15.2.0/compare \
  C:/msys64/home/bhavy/rtos-sim/include/SimClock.hpp
