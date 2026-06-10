@@ -1,7 +1,7 @@
 # RTOS Scheduler Simulator
 
 A tick-driven, preemptive priority scheduler simulator written in modern C++17.  
-Built to demonstrate core RTOS concepts found in production systems like **QNX** and **AUTOSAR** — without an actual kernel.
+Built to demonstrate core RTOS concepts found in production systems like **QNX** and — without an actual kernel.
 
 ---
 
